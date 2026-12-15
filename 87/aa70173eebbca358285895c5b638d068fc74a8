@@ -1,0 +1,134 @@
+.gitignore
+  h_b8ea55df62f1e4 1-15
+.idea/.gitignore
+  h_b8ea55df62f1e4 1-5
+.idea/AndroidProjectSystem.xml
+  h_b8ea55df62f1e4 1-6
+.idea/compiler.xml
+  h_b8ea55df62f1e4 1-6
+.idea/deploymentTargetSelector.xml
+  h_b8ea55df62f1e4 1-18
+.idea/deviceManager.xml
+  h_b8ea55df62f1e4 1-13
+.idea/gradle.xml
+  h_b8ea55df62f1e4 1-18
+.idea/misc.xml
+  h_b8ea55df62f1e4 1-10
+.idea/runConfigurations.xml
+  h_b8ea55df62f1e4 1-17
+.project
+  h_b8ea55df62f1e4 1-28
+.settings/org.eclipse.buildship.core.prefs
+  h_b8ea55df62f1e4 1-13
+README.md
+  h_b8ea55df62f1e4 1-33
+TODO.txt
+  h_b8ea55df62f1e4 1-1242
+app/.gitignore
+  h_b8ea55df62f1e4 1
+app/build.gradle
+  h_b8ea55df62f1e4 1-92
+app/google-services.json
+  h_b8ea55df62f1e4 1-29
+app/proguard-rules.pro
+  h_b8ea55df62f1e4 1-21
+app/src/androidTest/java/com/cursoserbatic/proyecto/ecomms/android/ExampleInstrumentedTest.java
+  h_b8ea55df62f1e4 1-25
+app/src/main/AndroidManifest.xml
+  h_b8ea55df62f1e4 1-73
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/BarcodeScannerActivity.java
+  h_b8ea55df62f1e4 1-206
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/LoginActivity.java
+  h_b8ea55df62f1e4 1-320
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/MainActivity.java
+  h_b8ea55df62f1e4 1-207
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/MyApplication.java
+  h_b8ea55df62f1e4 1-83
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/MyFirebaseMessagingService.java
+  h_b8ea55df62f1e4 1-196
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/SplashActivity.java
+  h_b8ea55df62f1e4 1-81
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/api/ApiCallback.java
+  h_b8ea55df62f1e4 1-7
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/api/ApiResponse.java
+  h_b8ea55df62f1e4 1-35
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/api/ApiService.java
+  h_b8ea55df62f1e4 1-65
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/api/RetrofitClient.java
+  h_b8ea55df62f1e4 1-143
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/api/SupabaseClient.java
+  h_b8ea55df62f1e4 1-306
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/api/UserTokenRequest.java
+  h_b8ea55df62f1e4 1-58
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/models/LoginResponse.java
+  h_b8ea55df62f1e4 1-36
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/models/User.java
+  h_b8ea55df62f1e4 1-33
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/utils/SessionManager.java
+  h_b8ea55df62f1e4 1-71
+app/src/main/res/drawable/circular_button.xml
+  h_b8ea55df62f1e4 1-9
+app/src/main/res/drawable/ic_launcher_background.xml
+  h_b8ea55df62f1e4 1-74
+app/src/main/res/drawable/ic_launcher_foreground.xml
+  h_b8ea55df62f1e4 1-31
+app/src/main/res/drawable/ic_notification.xml
+  h_b8ea55df62f1e4 1-11
+app/src/main/res/drawable/ic_notifications.xml
+  h_b8ea55df62f1e4 1-10
+app/src/main/res/drawable/scanner_overlay.xml
+  h_b8ea55df62f1e4 1-10
+app/src/main/res/layout/activity_barcode_scanner.xml
+  h_b8ea55df62f1e4 1-45
+app/src/main/res/layout/activity_login.xml
+  h_b8ea55df62f1e4 1-114
+app/src/main/res/layout/activity_main.xml
+  h_b8ea55df62f1e4 1-68
+app/src/main/res/layout/activity_splash.xml
+  h_b8ea55df62f1e4 1-35
+app/src/main/res/menu/main_menu.xml
+  h_b8ea55df62f1e4 1-10
+app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml
+  h_b8ea55df62f1e4 1-6
+app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml
+  h_b8ea55df62f1e4 1-6
+app/src/main/res/values-night/themes.xml
+  h_b8ea55df62f1e4 1-7
+app/src/main/res/values/colors.xml
+  h_b8ea55df62f1e4 1-11
+app/src/main/res/values/strings.xml
+  h_b8ea55df62f1e4 1-4
+app/src/main/res/values/themes.xml
+  h_b8ea55df62f1e4 1-18
+app/src/main/res/xml/backup_rules.xml
+  h_b8ea55df62f1e4 1-14
+app/src/main/res/xml/data_extraction_rules.xml
+  h_b8ea55df62f1e4 1-20
+app/src/test/java/com/cursoserbatic/proyecto/ecomms/android/ExampleUnitTest.java
+  h_b8ea55df62f1e4 1-17
+build.gradle
+  h_b8ea55df62f1e4 1-5
+gradle.properties
+  h_b8ea55df62f1e4 1-21
+gradle/libs.versions.toml
+  h_b8ea55df62f1e4 1-41
+gradle/wrapper/gradle-wrapper.properties
+  h_b8ea55df62f1e4 1-6
+gradlew
+  h_b8ea55df62f1e4 1-185
+gradlew.bat
+  h_b8ea55df62f1e4 1-89
+settings.gradle
+  h_b8ea55df62f1e4 1-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "87aa70173eebbca358285895c5b638d068fc74a8",
+  "prompts": {},
+  "humans": {
+    "h_b8ea55df62f1e4": {
+      "author": "oscargull <oscar@gullon.org>"
+    }
+  }
+}
