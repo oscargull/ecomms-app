@@ -1,0 +1,51 @@
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/MyFirebaseMessagingService.kt
+  s_eed8976fcb02ce::t_472b94bbbe8c60 1-182
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/api/UserTokenRequest.kt
+  s_eed8976fcb02ce::t_fa75e371651a27 1-12
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/MainActivity.kt
+  s_eed8976fcb02ce::t_4a09c68071856a 1-190
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/BarcodeScannerActivity.kt
+  s_eed8976fcb02ce::t_bcde09eb4bb395 1-204
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/api/ApiResponse.kt
+  s_eed8976fcb02ce::t_2ad867d087080a 1-11
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/api/ApiService.kt
+  s_eed8976fcb02ce::t_711325545ed3ed 1-62
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/LoginActivity.kt
+  s_eed8976fcb02ce::t_a8e96b7c258110 1-311
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/MyApplication.kt
+  s_eed8976fcb02ce::t_c99e71f094d3eb 1-84
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/api/SupabaseClient.kt
+  s_eed8976fcb02ce::t_a07e1dd7d04387 1-294
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/utils/SessionManager.kt
+  s_eed8976fcb02ce::t_b10891314188ab 1-54
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/api/RetrofitClient.kt
+  s_eed8976fcb02ce::t_f588c7e19673be 1-127
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/models/User.kt
+  s_eed8976fcb02ce::t_cc17694d64579a 1-12
+app/src/test/java/com/cursoserbatic/proyecto/ecomms/android/ExampleUnitTest.kt
+  s_eed8976fcb02ce::t_8572ea5ef36c5b 1-16
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/api/ApiCallback.kt
+  s_eed8976fcb02ce::t_a7dbde1fe9cc95 1-10
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/models/LoginResponse.kt
+  s_eed8976fcb02ce::t_e08fd0db350d22 1-14
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/SplashActivity.kt
+  s_eed8976fcb02ce::t_73ae0816a1cee8 1-80
+app/src/androidTest/java/com/cursoserbatic/proyecto/ecomms/android/ExampleInstrumentedTest.kt
+  s_eed8976fcb02ce::t_3971dbb1be64cf 1-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f5def455d3898dbf7fb86371a6b7c8ab924be799",
+  "prompts": {},
+  "sessions": {
+    "s_eed8976fcb02ce": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a27b5d-dcdd-7051-bdd4-cce3fbd83825",
+        "model": "unknown"
+      },
+      "human_author": "oscargull <oscar@gullon.org>"
+    }
+  }
+}
