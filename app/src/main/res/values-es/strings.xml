@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">E-COMMS</string>
+    <string name="action_logout">Cerrar sesión</string>
+    <string name="action_notifications">Notificaciones</string>
+    <string name="cancel">Cancelar</string>
+
+    <string name="login_title">Iniciar sesión</string>
+    <string name="login_subtitle">Tu tienda, en el móvil</string>
+    <string name="login_user">Usuario o email</string>
+    <string name="login_password">Contraseña</string>
+    <string name="login_user_required">Escribe tu usuario o email</string>
+    <string name="login_user_short">Mínimo 3 caracteres</string>
+    <string name="login_password_required">Escribe tu contraseña</string>
+    <string name="login_password_short">Mínimo 6 caracteres</string>
+    <string name="login_failed">No se pudo entrar: %1$s</string>
+    <string name="login_bad_response">El servidor ha respondido algo raro</string>
+    <string name="server_unreachable">No llego al servidor. Revisa api.baseUrl en local.properties</string>
+
+    <string name="your_store">Tu tienda</string>
+    <string name="store_loading">Cargando…</string>
+    <string name="store_none">Esta cuenta aún no tiene tienda</string>
+    <string name="store_failed">No se pudo cargar tu tienda</string>
+    <string name="store_map">Mapa con tu tienda en el centro</string>
+    <string name="scan_button">Escanear producto</string>
+    <string name="scan_hint">Va directo a tu inventario</string>
+    <string name="scan_sending">Añadiendo %1$s…</string>
+    <string name="scan_failed">No se pudo añadir: %1$s</string>
+    <string name="notifications_soon">La lista de notificaciones aún no está hecha</string>
+    <string name="logout_confirm">¿Cerrar la sesión en este móvil?</string>
+    <string name="exit_confirm">¿Cerrar la aplicación?</string>
+    <string name="exit">Cerrar</string>
+
+    <string name="scanner_label">Escanear</string>
+    <string name="scanner_help">Apunta la cámara al código de barras</string>
+    <string name="scanner_permission">El escáner necesita la cámara</string>
+    <string name="scanner_failed">No se pudo abrir la cámara: %1$s</string>
+</resources>

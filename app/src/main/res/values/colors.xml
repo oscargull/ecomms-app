@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Same tokens as src/styles.css in the ecomms web -->
+<resources>
+    <color name="signal">#FFD23F</color>
+    <color name="ink">#0B0B0B</color>
+    <color name="paper">#ECEAE4</color>
+
+    <color name="background">#ECEAE4</color>
+    <color name="foreground">#0B0B0B</color>
+    <color name="card">#F4F2EC</color>
+    <color name="muted_foreground">#55534E</color>
+    <color name="border">#0B0B0B</color>
+    <color name="destructive">#C8281E</color>
+</resources>

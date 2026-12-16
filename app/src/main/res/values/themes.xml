@@ -1,0 +1,42 @@
+<resources>
+    <style name="Theme.EcommsAndroid" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/foreground</item>
+        <item name="colorPrimaryVariant">@color/foreground</item>
+        <item name="colorOnPrimary">@color/background</item>
+        <item name="colorSecondary">@color/signal</item>
+        <item name="colorSecondaryVariant">@color/signal</item>
+        <item name="colorOnSecondary">@color/ink</item>
+        <item name="colorSurface">@color/card</item>
+        <item name="colorOnSurface">@color/foreground</item>
+        <item name="colorError">@color/destructive</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/ink</item>
+        <item name="android:windowLightStatusBar">@bool/light_bars</item>
+        <item name="shapeAppearanceSmallComponent">@style/Square</item>
+        <item name="shapeAppearanceMediumComponent">@style/Square</item>
+        <item name="materialButtonStyle">@style/Widget.MaterialComponents.Button.UnelevatedButton</item>
+    </style>
+
+    <style name="Theme.EcommsAndroid.Splash" />
+
+    <style name="Square" parent="">
+        <item name="cornerSize">0dp</item>
+    </style>
+
+    <!-- Small caps-like labels, as in the web dashboard -->
+    <style name="Label">
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:textColor">@color/muted_foreground</item>
+    </style>
+
+    <style name="Field" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/field_stroke</item>
+        <item name="boxStrokeWidth">2dp</item>
+        <item name="boxStrokeWidthFocused">3dp</item>
+    </style>
+</resources>

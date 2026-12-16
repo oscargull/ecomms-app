@@ -1,0 +1,17 @@
+*.iml
+.gradle
+/local.properties
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Editor files
+.idea/
+.project
+.settings/
+
+# Your own Firebase project (see README)
+app/google-services.json
