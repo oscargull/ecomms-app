@@ -1,0 +1,135 @@
+.gitignore
+  s_3d29ce70929541::t_f15c1f00c1aa8f 1-17
+README.es.md
+  s_3d29ce70929541::t_7cb8c4c24540fc 1-81
+README.md
+  s_3d29ce70929541::t_0a4bed1bd0e448 1-81
+app/build.gradle
+  s_3d29ce70929541::t_7de4907fedcae9 1-92
+app/src/main/AndroidManifest.xml
+  s_3d29ce70929541::t_c1574c37ef4e34 1-73
+app/src/main/assets/map_style.json
+  s_3d29ce70929541::t_dfb4d2533c9625 1
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/BarcodeScannerActivity.kt
+  s_3d29ce70929541::t_564225540a9b23 1-204
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/LoginActivity.kt
+  s_3d29ce70929541::t_3b361a94862825 1-308
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/MainActivity.kt
+  s_3d29ce70929541::t_2ff1ae8db04953 1-239
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/MyApplication.kt
+  s_3d29ce70929541::t_9df77296284ace 1-84
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/MyFirebaseMessagingService.kt
+  s_3d29ce70929541::t_344ea0bdd4cb25 1-182
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/api/ApiService.kt
+  s_3d29ce70929541::t_49e21ad1f78411 1-69
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/api/RetrofitClient.kt
+  s_3d29ce70929541::t_1e6ae5bfe1a021 1-127
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/api/SupabaseClient.kt
+  s_3d29ce70929541::t_b05965f00dad0a 1-300
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/models/Business.kt
+  s_3d29ce70929541::t_c277b69e05d139 1-10
+app/src/main/res/color/field_stroke.xml
+  s_3d29ce70929541::t_537e9eaf1a3d28 1-5
+app/src/main/res/drawable/card_shadow.xml
+  s_3d29ce70929541::t_9215d643dbd4e0 1-20
+app/src/main/res/drawable/ic_launcher_background.xml
+  s_3d29ce70929541::t_5fed90fc8616f9 1-9
+app/src/main/res/drawable/ic_launcher_foreground.xml
+  s_3d29ce70929541::t_a58795ae3e4bfe 1-11
+app/src/main/res/drawable/ic_store.xml
+  s_3d29ce70929541::t_b4ea7e09e3ad57 1-20
+app/src/main/res/drawable/marker.xml
+  s_3d29ce70929541::t_8384b7615c2110 1-7
+app/src/main/res/drawable/scan_button.xml
+  s_3d29ce70929541::t_567d0721d7a622 1-20
+app/src/main/res/drawable/scanner_overlay.xml
+  s_3d29ce70929541::t_e443cecb7f1a1d 1-7
+app/src/main/res/layout/activity_barcode_scanner.xml
+  s_3d29ce70929541::t_fb539b12d6af01 1-54
+app/src/main/res/layout/activity_login.xml
+  s_3d29ce70929541::t_8e35c7430197d1 1-108
+app/src/main/res/layout/activity_main.xml
+  s_3d29ce70929541::t_b266773f94aa91 1-118
+app/src/main/res/layout/activity_splash.xml
+  s_3d29ce70929541::t_b023776e6dfb9a 1-21
+app/src/main/res/menu/main_menu.xml
+  s_3d29ce70929541::t_eccfa10d2b0673 1-14
+app/src/main/res/values-es/strings.xml
+  s_3d29ce70929541::t_cc25e1ffb1e991 1-37
+app/src/main/res/values-night/bools.xml
+  s_3d29ce70929541::t_4d9c1a65ebcec0 1-4
+app/src/main/res/values-night/colors.xml
+  s_3d29ce70929541::t_311728a2a31471 1-9
+app/src/main/res/values/bools.xml
+  s_3d29ce70929541::t_5d99c57f5c5786 1-4
+app/src/main/res/values/colors.xml
+  s_3d29ce70929541::t_109e808ee4a590 1-14
+app/src/main/res/values/strings.xml
+  s_3d29ce70929541::t_3ca2547e9fce75 1-37
+app/src/main/res/values/themes.xml
+  s_3d29ce70929541::t_b12174e70e69ce 1-42
+gradle/libs.versions.toml
+  s_3d29ce70929541::t_7c340386df7268 1-45
+app/.gitignore
+  s_3d29ce70929541::t_1c776e484ab606 1
+app/proguard-rules.pro
+  s_3d29ce70929541::t_335147615106cb 1-21
+app/src/androidTest/java/com/cursoserbatic/proyecto/ecomms/android/ExampleInstrumentedTest.kt
+  s_3d29ce70929541::t_359e8bf22debf9 1-22
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/SplashActivity.kt
+  s_3d29ce70929541::t_582c12da47145d 1-80
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/api/ApiCallback.kt
+  s_3d29ce70929541::t_f3b191ae348f83 1-10
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/api/ApiResponse.kt
+  s_3d29ce70929541::t_cf0a2cb1684e31 1-11
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/api/UserTokenRequest.kt
+  s_3d29ce70929541::t_d3e16b48b25e08 1-12
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/models/LoginResponse.kt
+  s_3d29ce70929541::t_4e32068f169b6d 1-14
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/models/User.kt
+  s_3d29ce70929541::t_c22f4640c82982 1-12
+app/src/main/java/com/cursoserbatic/proyecto/ecomms/android/utils/SessionManager.kt
+  s_3d29ce70929541::t_af962f139df78f 1-54
+app/src/main/res/drawable/ic_notification.xml
+  s_3d29ce70929541::t_eb01baeaca2381 1-11
+app/src/main/res/drawable/ic_notifications.xml
+  s_3d29ce70929541::t_ade19d1d9f3122 1-10
+app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml
+  s_3d29ce70929541::t_bd7a2c0bf357ff 1-6
+app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml
+  s_3d29ce70929541::t_e76d34e9396de2 1-6
+app/src/main/res/xml/backup_rules.xml
+  s_3d29ce70929541::t_7b931a66c8f320 1-14
+app/src/main/res/xml/data_extraction_rules.xml
+  s_3d29ce70929541::t_8a4ca821134f64 1-20
+app/src/test/java/com/cursoserbatic/proyecto/ecomms/android/ExampleUnitTest.kt
+  s_3d29ce70929541::t_9b00a56009307b 1-16
+build.gradle
+  s_3d29ce70929541::t_b78b2a0eec815e 1-6
+gradle.properties
+  s_3d29ce70929541::t_fe313a322e12ed 1-21
+gradle/wrapper/gradle-wrapper.properties
+  s_3d29ce70929541::t_0106ac7fc97c90 1-6
+gradlew
+  s_3d29ce70929541::t_e9c8821c824905 1-185
+gradlew.bat
+  s_3d29ce70929541::t_a59da00bc2d6fb 1-89
+settings.gradle
+  s_3d29ce70929541::t_8cd71d39418b2a 1-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e1f74c12ee08c5eed5e73de3237c9f198edb2684",
+  "prompts": {},
+  "sessions": {
+    "s_3d29ce70929541": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3a9e1b8d-ff07-4544-b992-229f2d37577c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "oscargull <oscar@gullon.org>"
+    }
+  }
+}
